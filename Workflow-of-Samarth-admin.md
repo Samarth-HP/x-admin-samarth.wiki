@@ -11,12 +11,12 @@
 ### api - 
 It contains backend services.
 ### portal - It contains frontend  flow. 
-       ## Components - This folder contains login ,React-Admin
-          ## login- Here we have login form and login config.
-          ## react-admin - Here we begins our application app.j.
+       ### Components - This folder contains login ,React-Admin
+          ### login- Here we have login form and login config.
+          ### react-admin - Here we begins our application app.j.
                       - If we want to add side bar component then we have to add component in to config file under layout folder.
                       - In app.js we have configartions of Hasura, appoloclients
-          ## Custom Hasura - Where we are writing custom query with Hasura.
+          ### Custom Hasura - Where we are writing custom query with Hasura.
                         - Custom queries are there in side the record folder, and need to call them in to customFeild.js to work with Hasura.
 to know more about:
 React Admin: https://marmelab.com/react-admin/
