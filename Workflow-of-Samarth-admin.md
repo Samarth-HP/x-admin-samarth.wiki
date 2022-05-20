@@ -1,11 +1,3 @@
-### How to run Samarth admin console :
-1. fork the repo
-2. clone repo using **git clone https://github.com/Samagra-Development/x-admin-samarth.git**.
-3. In the root directory run the docker **docker-compose up -d --build**.
-4. navigate to portal folder **cd portal**.
-5. Then run **npm run dev** to run the application.
-6. Hit **http://localhost:3000/** in the browser.
-
 
 ### Folder structure
 ### api - 
